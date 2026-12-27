@@ -42,3 +42,13 @@
 
 /* New studio artwork gallery photo */
 .gallery-grid img[src="images/studio-gallery-wall.jpg"] { object-fit: cover; object-position: center; }
+
+/* TidyCal booking: responsive, comfortable viewing on all devices */
+.tidycal-booking-section{padding:82px 0 95px;background:var(--paper)}
+.tidycal-booking-section h2{font-family:var(--serif);font-size:clamp(48px,6vw,88px);line-height:.95;max-width:950px;margin:14px 0 24px}
+.tidycal-booking-section .wrap>p{max-width:900px;line-height:1.75}
+.tidycal-frame{background:#fff;border:1px solid #382c2320;border-radius:12px;padding:clamp(12px,2.5vw,30px);margin:36px 0 22px;min-height:340px}
+.tidycal-frame .tidycal-embed{width:100%;min-height:300px}
+.tidycal-frame iframe{max-width:100%;width:100%;border:0}
+.tidycal-booking-section .booking-small{font-size:13px;line-height:1.7}
+@media(max-width:650px){.tidycal-booking-section{padding:58px 0 70px}.tidycal-frame{margin-top:25px}}
